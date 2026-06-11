@@ -1,0 +1,17 @@
+# Ignore machine learning models
+*.pkl
+anomaly_model.pkl
+
+# Ignore dataset files
+*.csv
+baseline_traffic.csv
+
+# Ignore Python cache and virtual environments
+__pycache__/
+venv/
+env/
+.env
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
